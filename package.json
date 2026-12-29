@@ -12,7 +12,7 @@
 		"format": "prettier --write ."
 	},
 	"engines": {
-		"node": ">=24"
+		"node": "24.x"
 	},
 	"overrides": {
 		"cookie": "0.7.2",
