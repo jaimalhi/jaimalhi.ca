@@ -8,6 +8,12 @@
 	<h1 class="text-5xl font-bold underline underline-offset-4 mb-6 decoration-accent">Projects</h1>
 	<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
 		<ProjectBlock
+			src={projects.truthle}
+			alt="Truthle.app"
+			href="https://truthle.app/"
+			utilizes={['typescript', 'react']}
+		/>
+		<ProjectBlock
 			src={projects.autosec}
 			alt="AutoSec"
 			href="https://github.com/KoushaAm/AutoSec"
@@ -26,12 +32,6 @@
 			utilizes={['android', 'kotlin', 'android_studio']}
 		/>
 		<ProjectBlock
-			src={projects.incident_report}
-			alt="Incident Reporter"
-			href="https://github.com/jaimalhi/Incident-Reporter"
-			utilizes={['angular', 'bootstrap', 'mongodb', 'typescript']}
-		/>
-		<ProjectBlock
 			src={projects.trade_trove}
 			alt="Trade Trove"
 			href="https://github.com/jaimalhi/TradeTrove"
@@ -43,6 +43,12 @@
 			href="https://github.com/jaimalhi/Go-Booking"
 			utilizes={['go', 'sqlite']}
 		/>
+		<!-- <ProjectBlock
+			src={projects.incident_report}
+			alt="Incident Reporter"
+			href="https://github.com/jaimalhi/Incident-Reporter"
+			utilizes={['angular', 'bootstrap', 'mongodb', 'typescript']}
+		/> -->
 		<!-- <ProjectBlock
 			src={projects.discord_bot}
 			alt="Discord Music Bot"

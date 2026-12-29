@@ -20,6 +20,7 @@ export const logos = {
 };
 
 export const projects = {
+	truthle: '/projects/truthle.webp',
 	bevr: '/projects/bevr.webp',
 	autosec: '/projects/autosec.webp',
 	avio_tutor: '/projects/avio-tutor.webp',

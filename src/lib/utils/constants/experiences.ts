@@ -1,4 +1,4 @@
-import { global, logos } from './images.ts';
+import { logos } from './images.ts';
 
 interface Experience {
 	src: string;
@@ -9,17 +9,26 @@ interface Experience {
 	description: string[];
 }
 
-export const company: Experience = {
-	src: global.no_image,
-	srcAlt: 'Company Logo',
-	companyLinkedIn: 'https://www.linkedin.com/company/company-name/',
-	duration: 'MONTH YEAR - MONTH YEAR',
-	title: 'TITLE | COMPANY NAME',
-	description: [
-		'company description placeholder',
-		'company description placeholder',
-		'company description placeholder'
-	]
+// export const company: Experience = {
+// 	src: logos.image_name,
+// 	srcAlt: 'Company Logo',
+// 	companyLinkedIn: 'https://www.linkedin.com/company/company-name/',
+// 	duration: 'MONTH YEAR - MONTH YEAR',
+// 	title: 'TITLE | COMPANY NAME',
+// 	description: [
+// 		'company description placeholder',
+// 		'company description placeholder',
+// 		'company description placeholder'
+// 	]
+// };
+
+export const fispan: Experience = {
+	src: logos.fispan,
+	srcAlt: 'FISPAN Logo',
+	companyLinkedIn: 'https://www.linkedin.com/company/fispan/',
+	duration: 'JANUARY 2027 - PRESENT',
+	title: 'Software Engineer I | FISPAN',
+	description: []
 };
 
 export const axis_consulting: Experience = {
@@ -48,7 +57,7 @@ export const blueprint: Experience = {
 	]
 };
 
-export const fispan: Experience = {
+export const fispan_coop: Experience = {
 	src: logos.fispan,
 	srcAlt: 'FISPAN Logo',
 	companyLinkedIn: 'https://www.linkedin.com/company/fispan/',
